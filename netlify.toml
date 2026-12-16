@@ -1,5 +1,13 @@
 [build]
-  command = "npm run build"
+  # Keep any restored output outside the public directory before packaging.
+  command = """
+    set -e
+    if [ -d dist/standalone ]; then
+      previous=$(mktemp -d dist/.previous-XXXXXX)
+      mv dist/standalone "$previous/standalone"
+    fi
+    npm run build
+  """
   publish = "dist/standalone"
 
 [build.environment]
