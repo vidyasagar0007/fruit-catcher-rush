@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#039ee3">
+<meta name="description" content="Catch. Combo. Survive. Catch tropical fruit, dodge bombs and master five arcade modes in Fruit Catcher Rush.">
+<title>Fruit Catcher Rush</title>
+<link rel="icon" href="assets/apple.webp">
+<link rel="preload" href="assets/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="app" data-screen="START">
+<div class="island"></div><div class="mist"></div>
+<section id="home" aria-label="Main menu">
+<div id="floaters" aria-hidden="true"></div>
+<header>
+<button id="rank" data-do="stats" aria-label="Player level and records">
+<img src="assets/star.webp" alt=""><span><strong id="rankName">Level 1</strong>
+<span class="track"><i id="xpFill"></i><b id="xp">0 / 100 XP</b></span></span></button>
+<nav aria-label="Game options">
+<button class="orb" data-do="help" title="How to play" aria-label="How to play" data-icon="help"></button>
+<button class="orb" data-do="sound" aria-label="Mute sound" data-icon="sound"></button>
+<button class="orb" data-do="settings" title="Settings" aria-label="Settings" data-icon="settings"></button>
+</nav>
+</header>
+<div class="brand"><h1><img src="assets/logo.webp" alt="Fruit Catcher Rush"></h1><p>Catch. Combo. Survive.</p></div>
+<div class="launch">
+<div id="modes">
+<button class="orb" aria-label="Previous mode" data-do="prev" data-icon="left"></button>
+<button id="select" data-do="modes" aria-label="Choose game mode"><img id="modeIcon" src="assets/apple.webp" alt=""><span aria-live="polite"><b id="mode">Classic</b><small><img src="assets/trophy.webp" alt=""> Best <span id="best">0</span></small></span></button>
+<button class="orb" aria-label="Next mode" data-do="next" data-icon="right"></button>
+</div>
+<button id="start-btn" class="go" data-do="start"><span data-icon="play"></span>PLAY</button>
+</div>
+<footer>
+<button data-do="daily"><span><img src="assets/daily.webp" alt=""><i id="dailyDot" hidden></i></span>Daily</button>
+<button data-do="achievements"><span><img src="assets/trophy.webp" alt=""></span>Achievements</button>
+<button data-do="style"><span><img src="assets/shop.webp" alt=""></span>Baskets</button>
+</footer>
+</section>
+<section id="playfield" aria-label="Game" hidden>
+<div id="hud">
+<div class="counter" id="scoreBox"><small>Score</small><b id="score">0</b></div>
+<div class="counter" id="levelBox"><small id="modeName">Classic</small><b id="level"></b></div>
+<div class="counter" id="comboBox"><small>Combo</small><b id="combo">×1</b><i id="streak"></i></div>
+<div class="counter" id="statusBox"><small id="statusLabel"></small><b id="status"></b></div>
+<button class="orb" data-do="pause" data-icon="pause" aria-label="Pause"></button>
+</div>
+<div id="powers"></div>
+<canvas id="game-canvas" aria-label="Catch fruit in your basket. Move with the mouse, drag, or use the arrow keys. Press Space to pause."></canvas>
+<div id="hint"></div>
+</section>
+</main>
+<dialog id="sheet" aria-labelledby="heading">
+<div id="cap"><h2 id="heading"></h2><button class="orb" aria-label="Close" data-icon="close" data-do="close"></button></div>
+<div id="content"></div>
+</dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
