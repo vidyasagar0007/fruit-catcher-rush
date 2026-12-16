@@ -1,5 +1,7 @@
 # Fruit Catcher Rush
 
+**[Play Fruit Catcher Rush](https://fruit-catcher-rush.netlify.app/)**
+
 Catch falling fruit, dodge bombs and keep a streak going across five arcade modes. Line up the center of the basket for extra points, chase daily goals and unlock new baskets and island themes. The standalone game runs entirely in the browser, without an account or ads.
 
 <p align="center">
